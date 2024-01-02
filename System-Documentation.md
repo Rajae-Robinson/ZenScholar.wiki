@@ -30,20 +30,52 @@ The objectives of the application are the following:
 
 ### Libraries Used
 1. Vitest - Unit testing
-2. Husky - Git hooks
+2. Husky - Git hooks for automating quality checks in the development workflow.
 3. Prettier & ESLint - formatting and linting
 
 ## System Architecture
-mobile responsive
-### Project Structure
+ZenScholar follows React.js component-based architecture. This approach breaks down the user interface into reusable and modular components. 
+These components encapsulate their logic and appearance, fostering code reusability, maintainability, and scalability.
 
-### PWA Support & Offline Capabilities
+> Reusable components are placed in the `components` folder, while components that render entire pages are placed in the `pages` folder.
+
+**Typescript**
+
+The application utilizes TypeScript in conjunction with JavaScript. TypeScript introduces static typing to the codebase, enhancing development by detecting potential errors during the development phase. This results in more robust code, better documentation through type annotations, improved code readability, and enhanced developer tooling support, ultimately leading to fewer bugs and increased productivity.
+
+**Styling with TailwindCSS**
+
+TailwindCSS is a utility-first CSS framework. It enables rapid UI development by providing a set of utility classes that can be directly applied in HTML. This approach facilitates quick prototyping and consistent UI design across the application. TailwindCSS offers flexibility without sacrificing maintainability, allowing for efficient customization and adherence to a consistent design system.
+
+### Responsive Design, PWA Support & Offline Capabilities
+
+The website adapts to various viewports including mobile phones, tablets, desktops and laptops. Also, it supports Progressive Web Application (PWA) features, allowing users to install the website like a native app and access certain functionalities offline for a seamless experience even without an active internet connection.
+
+Demo:
+
+
+### Semantic HTML and Accessibility
+
+The use of [semantic HTML elements](https://www.w3schools.com/html/html5_semantic_elements.asp) within the codebase benefits users and assistive technologies by providing context and hierarchy, facilitating better comprehension and navigation of the content.
+
+By adhering to Web Content Accessibility Guidelines (WCAG), the design and development of ZenScholar ensures features such as keyboard navigation, proper labeling of interactive elements, sufficient color contrast, and descriptive alt text for images. These practices enable users with disabilities to navigate, understand, and interact with the platform effectively, fostering an inclusive environment where everyone can access the resources and tools offered by ZenScholar to support their mental health needs.
 
 ### Unit Testing
 
+Unit testing is a critical aspect of the development process as it ensures code reliability and functionality. Vitest, the chosen unit testing framework, enables developers to create and execute automated tests for individual components and functions. This practice assists in identifying and resolving issues early in the development cycle, improving code quality, and providing a safety net against regressions.
+
 #### Static Analysis Testing
 
+Husky, Prettier, and ESLint are integrated into the collaborative workflow to enforce code quality and prevent regressions:
+
+- Husky: Git hooks are used to trigger automated quality checks before commits or pushes. This ensures that code adheres to defined standards, preventing code with potential issues from entering the codebase.
+
+- Prettier & ESLint: These tools work together to enforce code formatting and style guidelines consistently. Prettier automates code formatting, while ESLint focuses on detecting and fixing potential code issues based on defined rules.
+
+
+
 ### Hosting Platform
+
 The site is hosted by https://render.com.
 
 ## Installation and Setup
