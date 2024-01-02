@@ -54,6 +54,9 @@ The website adapts to various viewports including mobile phones, tablets, deskto
 
 Demo:
 
+https://github.com/Rajae-Robinson/ZenScholar/assets/31189485/7c244654-2606-4b43-9a34-92cc99e18a2e
+
+
 
 #### Semantic HTML and Accessibility
 
