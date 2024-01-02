@@ -85,4 +85,4 @@ The site is hosted by https://render.com.
 Visit [project setup documentation](https://github.com/Rajae-Robinson/ZenScholar?tab=readme-ov-file#project-setup).
 
 ## Appendix
-Design Document: https://www.figma.com/file/jJo4ZYFSYgGjjPVLGGqzHe/Major-Project?type=design&node-id=72%3A3&mode=design&t=RTgIBoM5WX4QPexQ-1
+Design Document: [Figma - ZenScholar Designs](https://www.figma.com/file/jJo4ZYFSYgGjjPVLGGqzHe/Major-Project?type=design&node-id=72%3A3&mode=design&t=RTgIBoM5WX4QPexQ-1) 
