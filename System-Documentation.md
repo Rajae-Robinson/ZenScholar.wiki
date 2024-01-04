@@ -30,7 +30,7 @@ The objectives of the application are the following:
 **Frameworks**: React.js, TailwindCSS
 
 **Libraries**:
-1. Vitest - Unit testing
+1. Vitest and React Testing Library - Unit testing
 2. Husky - Git hooks for automating quality checks in the development workflow.
 3. Prettier & ESLint - formatting and linting
 
@@ -68,7 +68,7 @@ By adhering to Web Content Accessibility Guidelines (WCAG), the design and devel
 
 #### Unit Testing
 
-Unit testing is a critical aspect of the development process as it ensures code reliability and functionality. Vitest, the chosen unit testing framework, enables developers to create and execute automated tests for individual components and functions. This practice assists in identifying and resolving issues early in the development cycle, improving code quality, and providing a safety net against regressions.
+Vitest, the chosen unit testing framework, enables developers to create and execute automated tests for individual components and functions. This practice assists in identifying and resolving issues early in the development cycle, improving code quality, and providing a safety net against regressions.
 
 #### Static Analysis Testing
 
